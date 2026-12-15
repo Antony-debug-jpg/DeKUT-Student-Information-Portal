@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /student/
+Disallow: /admin/
+Disallow: /config/
+Disallow: /includes/
+Disallow: /setup_admin.php
+Sitemap: http://localhost/dekut-student-portal/sitemap.xml

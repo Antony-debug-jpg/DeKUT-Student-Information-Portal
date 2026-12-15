@@ -1,0 +1,15 @@
+CREATE DATABASE IF NOT EXISTS dekut_student_portal
+CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE dekut_student_portal;
+
+CREATE TABLE IF NOT EXISTS students (
+    id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    full_name VARCHAR(120) NOT NULL,
+    student_number VARCHAR(40) NOT NULL UNIQUE,
+    email VARCHAR(190) NOT NULL UNIQUE,
+    programme VARCHAR(120) NOT NULL,
+    password VARCHAR(255) NOT NULL,
+    role ENUM('student','admin') NOT NULL DEFAULT 'student',
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+);
